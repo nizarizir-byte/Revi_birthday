@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Princess Revi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+    <div class="firework-layer" id="fireworkLayer" aria-hidden="true"></div>
+    <div class="smile-pop" id="smilePop" aria-live="polite">Smile!</div>
+
+    <main class="scene">
+      <section class="birthday-card" aria-labelledby="card-title">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <p class="eyebrow">A little celebration made for</p>
+        <h1 id="card-title">Princess Revi</h1>
+
+        <button class="envelope" id="openEnvelope" type="button" aria-label="Open birthday envelope">
+          <span class="envelope-shadow"></span>
+          <span class="paper">
+            <span class="stamp">*</span>
+            <span class="paper-title">For you</span>
+            <span class="typed-message" id="typedMessage"></span>
+            <span class="caret" aria-hidden="true"></span>
+          </span>
+          <span class="envelope-back"></span>
+          <span class="envelope-front"></span>
+          <span class="flap"></span>
+          <span class="seal">*</span>
+        </button>
+
+        <p class="hint" id="hint">Tap the envelope to open Princess Revi's birthday note</p>
+
+        <div class="controls" aria-label="Birthday card controls">
+          <button class="mini-button" id="replayButton" type="button">Close</button>
+          <button class="mini-button" id="musicButton" type="button" aria-pressed="false">Music</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
